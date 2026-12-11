@@ -261,8 +261,6 @@ With prefix argument INSERT-VALUE, insert the result at point."
 ;; org-roam-dailies: Journal with one org-roam note per day, so that day
 ;; entries and notes can link to each other.
 (use-feature org-roam-dailies
-  :after org-roam
-
   :custom
   ;; A day note has a plan, timed journal entries and an evening review.
   ;; The capture adds a timed entry under "Journal"; the plan and the review
